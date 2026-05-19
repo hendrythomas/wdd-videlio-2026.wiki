@@ -1,9 +1,4 @@
-Dit document gaat naar de wiki als het af is 
-
- 
-
 # Debriefing 
-
  
 
 ## Opdracht 
