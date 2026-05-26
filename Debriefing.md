@@ -98,14 +98,18 @@ De website moet ontworpen zijn voor de volgende gebruikers:
 
 * Slechtzienden (VIPs) 
 
-   80% van de gebruikers bestaat uit VIPs. Dit is de belangrijkste doelgroep van de website. 
+  80% van de gebruikers bestaat uit VIPs. Dit is de belangrijkste doelgroep van de website. 
 
-   *  Videlio biedt een netwerk voor VIPs. VIPs moeten gelijk een duidelijke indruk van een gemeenschap krijgen. 
+  * Videlio biedt een netwerk voor VIPs. VIPs moeten gelijk een duidelijke indruk van een gemeenschap krijgen. 
 
-    * VIPs moeten zich makkelijk kunnen inschrijven / contact op kunnen nemen. 
+  * VIPs moeten zich makkelijk kunnen inschrijven / contact op kunnen nemen.
+
+  * Deze gebruikers ontdekken en raken geïnspireerd.
 
 * Bedrijven 
 
-   *  Bedrijven moeten ook makkelijk contact op kunnen nemen. 
+  * Bedrijven moeten ook makkelijk contact op kunnen nemen. 
 
-   *  Bedrijven moeten een professionele indruk krijgen van de website. 
+  * Bedrijven moeten een professionele indruk krijgen van de website. 
+
+  * Deze gebruikers worden geïnformeerd.
