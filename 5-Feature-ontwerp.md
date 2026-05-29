@@ -1,9 +1,9 @@
-# Aparte website / styling
+# Aparte website / content
 
 Vraagstukken:
 *  Gebruikers moeten weten of de tweede website voor hen nodig is
 *  De optie moet worden gecommuniceerd zonder afleidend te zijn.
-*  Is de tweede website nodig als de huidige website toegankelijk is?
+*  Hoe wordt dit geactiveerd?
 
 Oplossingen:
 *  
