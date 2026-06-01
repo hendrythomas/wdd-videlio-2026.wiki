@@ -37,3 +37,4 @@ Verder zijn we ook bezig geweest met het ontwikkelen van een nieuw logo, maar hi
 
 De opdrachtgever was erg enthousiast over de aanpassingen die wij hebben gedaan aan de website. Het begint dus steeds meer echt Videlio te worden.
 Verder hebben we tijdens het gesprek gehad over de toepassing van het CMS en hoe we dit willen implementeren. Dit lijkt steeds haalbaarder te worden dus dat is fijn.
+Voor nu willen wij het toegankelijkheidspaneel ontwikkelen zodat dit ook getest kan worden. Ook willen we experimenteren met het 'verstoppen' van paragrafen achter 'lees meer' knopjes. Daarnaast gaan we gewoon verder met het ontwikkelen van de gehele website.
