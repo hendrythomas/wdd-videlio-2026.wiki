@@ -31,4 +31,9 @@ In deze versie van de homepagina hebben we onze focus veel meer gelegd op wat Vi
 
 Ook zijn we begonnen aan een toegankelijkheidstabje waarbij gebruikers bijvoorbeeld font sizes of contrast kunnen aanpassen. 
 
-Verder zijn we ook bezig geweest met het ontwikkelen van een nieuw logo, maar hier
+Verder zijn we ook bezig geweest met het ontwikkelen van een nieuw logo, maar hieruit zijn nog een goede logo's gekomen. We zijn nu gestopt met het ontwikkelen van nieuwe logo's, omdat dit niet de prioriteit is van de nieuwe website.
+
+## Gesprek met Videlio
+
+De opdrachtgever was erg enthousiast over de aanpassingen die wij hebben gedaan aan de website. Het begint dus steeds meer echt Videlio te worden.
+Verder hebben we tijdens het gesprek gehad over de toepassing van het CMS en hoe we dit willen implementeren. Dit lijkt steeds haalbaarder te worden dus dat is fijn.
