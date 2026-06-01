@@ -26,3 +26,9 @@ Aan de hand van het vorige gesprek met Videlio hebben wij de onze website een ni
 
 <img alt="Tweede versie van de homepagina" src="https://github.com/user-attachments/assets/13e1e4f2-ea78-4d96-a70a-22b765fb2a2d" />
 *Figuur 3: Tweede versie van de homepagina.*
+
+In deze versie van de homepagina hebben we onze focus veel meer gelegd op wat Videlio mee wil brengen aan de bezoeker. Ook hebben we een workshop uitgelicht om aan te sporen dat bezoekers mee gaan doen met de workshops en bijeenkomsten van Videlio. We hebben een sterke beknopte samenvatting van Videlio op de website gezet zodat de juiste hoofddoelgroep wordt bereikt. 
+
+Ook zijn we begonnen aan een toegankelijkheidstabje waarbij gebruikers bijvoorbeeld font sizes of contrast kunnen aanpassen. 
+
+Verder zijn we ook bezig geweest met het ontwikkelen van een nieuw logo, maar hier
