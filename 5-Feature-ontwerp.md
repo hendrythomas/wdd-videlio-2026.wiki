@@ -10,7 +10,7 @@ Oplossingen:
    *  Content uitklappen
    *  Belangrijkste informatie eerst
    *  Inspiratie:
-      *  https://espen.design/
+      *  https://espen.design
       *  https://www.rijksmuseum.nl/nl/collectie
 
 # Accessibility tools
