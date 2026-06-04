@@ -9,6 +9,9 @@ Oplossingen:
 *  Website ontwerpen voor screen reader
    *  Content uitklappen
    *  Belangrijkste informatie eerst
+   *  Inspiratie:
+      *  https://espen.design/
+      *  https://www.rijksmuseum.nl/nl/collectie
 
 # Accessibility tools
 
