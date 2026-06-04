@@ -6,7 +6,9 @@ Vraagstukken:
 *  Hoe wordt dit geactiveerd?
 
 Oplossingen:
-*  
+*  Website ontwerpen voor screen reader
+   *  Content uitklappen
+   *  Belangrijkste informatie eerst
 
 # Accessibility tools
 
