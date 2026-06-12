@@ -38,3 +38,10 @@ Verder zijn we ook bezig geweest met het ontwikkelen van een nieuw logo, maar hi
 De opdrachtgever was erg enthousiast over de aanpassingen die wij hebben gedaan aan de website. Het begint dus steeds meer echt Videlio te worden.
 Verder hebben we tijdens het gesprek gehad over de toepassing van het CMS en hoe we dit willen implementeren. Dit lijkt steeds haalbaarder te worden dus dat is fijn.
 Voor nu willen wij het toegankelijkheidspaneel ontwikkelen zodat dit ook getest kan worden. Ook willen we experimenteren met het 'verstoppen' van paragrafen achter 'lees meer' knopjes. Daarnaast gaan we gewoon verder met het ontwikkelen van de gehele website.
+
+# Iteratie 3
+
+Tijdens onze derde iteratie zijn we verder gegaan met het ontwikkelen van de website. Vanuit onze coach hebben wij het advies gekregen om de hiërarchie van onze content nog even na te lopen, omdat het nog niet heel mooi samenkomt. Daarom hebben wij hiervoor een middag gezeten en een nieuwe in elkaar gezet.
+
+<img loading="lazy" alt="Sitemap van de website 'Doe mee' met vier hoofdcategorieën: Agenda/Doe mee (met subcategorieën Workshop, Thema-bijeenkomst en VIPLab inclusief gemaakte projecten), Verhalen (met Verhalen van VIPs, Podcasts, Radio en Verhaal), Innovaties (met Projecten zoals Project viziere, LumiCane en OV Knoop Eindhoven; Werk van HvA studenten; en Steunen/sponsoren) en Contact (met Over ons en Algemene contactgegevens)." src="https://github.com/user-attachments/assets/55bdda83-7c5d-4083-be0f-178f541d9640" />
+*Figuur 4: Nieuwe content hiërarchie*
