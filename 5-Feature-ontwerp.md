@@ -13,6 +13,7 @@ Oplossingen:
       *  https://espen.design
       *  https://www.rijksmuseum.nl/nl/collectie
 
+
 # Accessibility tools
 
 *  Text size
@@ -24,11 +25,18 @@ Extra
 *  Cursor groter
 *  Reduced motion
 
+
 # Skip to content
 
-Feedback gekregen van ...
+Feedback gekregen van Roger ...
 
-# Assets
+
+# User data
+
+Er hoeft momenteel niks op de server opgeslagen te worden. Voor de instellingen is alleen local storage nodig.
+
+
+# Licenses
 
 *  Material Icons - Apache License Version 2.0 https://developers.google.com/fonts/docs/material_icons
 *  System UIcons - "Use how you want, without attribution" https://www.systemuicons.com/
