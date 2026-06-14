@@ -43,5 +43,8 @@ Voor nu willen wij het toegankelijkheidspaneel ontwikkelen zodat dit ook getest 
 
 Tijdens onze derde iteratie zijn we verder gegaan met het ontwikkelen van de website. Vanuit onze coach hebben wij het advies gekregen om de hiërarchie van onze content nog even na te lopen, omdat het nog niet heel mooi samenkomt. Daarom hebben wij hiervoor een middag gezeten en een nieuwe in elkaar gezet.
 
-<img loading="lazy" alt="Sitemap van de website 'Doe mee' met vier hoofdcategorieën: Agenda/Doe mee (met subcategorieën Workshop, Thema-bijeenkomst en VIPLab inclusief gemaakte projecten), Verhalen (met Verhalen van VIPs, Podcasts, Radio en Verhaal), Innovaties (met Projecten zoals Project viziere, LumiCane en OV Knoop Eindhoven; Werk van HvA studenten; en Steunen/sponsoren) en Contact (met Over ons en Algemene contactgegevens)." src="https://github.com/user-attachments/assets/55bdda83-7c5d-4083-be0f-178f541d9640" />
+<img loading="lazy" alt="Sitemap van de website 'Doe mee' met vier hoofdcategorieën: Agenda/Doe mee (met subcategorieën Workshop, Thema-bijeenkomst en VIPLab inclusief gemaakte projecten), Verhalen (met Verhalen van VIPs, Podcasts, Radio en Verhaal), Innovaties (met Projecten zoals LumiCane) en Contact (met Over ons en Algemene contactgegevens)." src="https://github.com/user-attachments/assets/55bdda83-7c5d-4083-be0f-178f541d9640" />
 *Figuur 4: Nieuwe content hiërarchie*
+
+## Gesprek met Videlio
+Tijdens het gesprek gaf Videlio aan de stukjes 'fysieke toegankelijkheid' en 'persoonlijke groei' te missen in hun website. Ook is er een testomgeving beschikbaar gemaakt voor ons, waarin wij een CMS in kunnen opzetten. Daar willen we volgende iteratie mee aan de gang.
