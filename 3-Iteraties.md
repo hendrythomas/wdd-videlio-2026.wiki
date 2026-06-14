@@ -48,3 +48,12 @@ Tijdens onze derde iteratie zijn we verder gegaan met het ontwikkelen van de web
 
 ## Gesprek met Videlio
 Tijdens het gesprek gaf Videlio aan de stukjes 'fysieke toegankelijkheid' en 'persoonlijke groei' te missen in hun website. Ook is er een testomgeving beschikbaar gemaakt voor ons, waarin wij een CMS in kunnen opzetten. Daar willen we volgende iteratie mee aan de gang.
+
+# Iteratie 4
+
+Tijdens onze vierde iteratie zijn we begonnen met het implementeren van het CMS in de content. Het is gelukt om sommige delen van de content op te halen uit het CMS. Dit zijn de artikelen en bijeenkomsten. Andere delen moeten we nog hier in verwerken. Verder hebben we het toegankelijkheidsknopje afgemaakt.
+
+## Gesprek met Videlio
+Als voorbereiding op de overdracht hebben wij de contactgegevens van de beheerder van hun website gekregen. Hiermee willen we komende maandag in overleg gaan over de overdracht van het project. 
+
+Verder hebben we feedback gekregen over de manier waarop het CMS is ingericht. Deze dingen willen we de komende dagen aanpassen wanneer we het hele CMS implementeren. Verder is het ook handig als we een stappenplan of voorbeeld kunnen geven voor de manier van het schrijven van een artikel. Ook is het handig om een uitleg over gebruik van het CMS te schrijven.
