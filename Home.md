@@ -1,56 +1,11 @@
 **Design rationale**
 
-**Herdesign Videlio Website**
+# Herdesign Videlio Website
 
-**Minor Web Design & Development**
+## Minor Web Design & Development
 
 **Eva Stam, Ocean Gonen, Romy Groen, Thomas Hendry**
 
-# Inhoudsopgave
-
-[Briefing Videlio 2](#_Toc1622566068)
-
-[Debriefing. 2](#_Toc602380699)
-
-[Opdracht: 3](#_Toc524389278)
-
-[Prioriteiten: 3](#_Toc1378414827)
-
-[Succescriteria: 3](#_Toc12215916)
-
-[Planning: 4](#_Toc1891711728)
-
-[Wijze van samenwerking: 4](#_Toc172555280)
-
-[Ontwerp: 4](#_Toc703392456)
-
-[De probleemdefinitie: 4](#_Toc2017381437)
-
-[Probleem: 5](#_Toc1201359329)
-
-[Doel van de website: 5](#_Toc1686780860)
-
-[Oplossing: 5](#_Toc533089794)
-
-[Uitleg code 6](#_Toc1988407499)
-
-[Eerste impressie 7](#_Toc1822408828)
-
-[Ons trots 7](#_Toc1375580418)
-
-[1\. Geanimeerde tab-index 8](#_Toc1258491046)
-
-[2\. ‘Lees voor’-knop 8](#_Toc854421767)
-
-[3\. Zoekbalk in dialoogvenster 9](#_Toc1260284087)
-
-[4\. Progressive disclosure 9](#_Toc988972318)
-
-[5\. Toegankelijkheidspaneel 10](#_Toc1738662942)
-
-[6\. Overige 10](#_Toc708212882)
-
-[Onze leerdoelen 11](#_Toc226465960)
 
 # Briefing Videlio
 
@@ -240,7 +195,8 @@ Ook kan de opdrachtgever podcastafleveringen en links naar radio-uitzendingen up
 
 De homepage is het startpunt van de website en is tegelijkertijd ook de 'Doe mee' pagina. Dit hebben we zo vormgegeven omdat wij de indruk willen geven dat Videlio een gemeenschap is waar je werkelijk aan mee kunt doen. Het moet zo laagdrempelig mogelijk zijn om te kunnen participeren, zodat er meer mensen gaan bijdragen.
 
-  
+<img width="1751" height="737" alt="image" src="https://github.com/user-attachments/assets/2d951475-8cb2-44ab-9c1b-6c28a0d70c26" />
+
 Op deze pagina staat dan ook gelijk een workshop of bijeenkomst uitgelicht, mensen kunnen zich gelijk aanmelden als ze dit willen. Terugkerende gebruikers zien gelijk wat er nieuw bij is en kunnen blijven participeren.
 
 ## Ons trots
@@ -252,13 +208,44 @@ Door hiermee te innoveren zijn we op verschillende oplossingen gekomen die hier 
 
 Wanneer gebruikers met de Tab-toets door de website navigeren, beweegt deze mee naar het volgende element dat is geselecteerd.
 
+<img width="1014" height="122" alt="Bezig met opnemen 2026-06-18 111233" src="https://github.com/user-attachments/assets/1936f101-eb26-4b18-add6-83ca28a53b56" />
+
 Tijdens het laatste gesprek met Roger en Peter waren zij hier erg tevreden mee. Vooral Peter verliest zijn muis vaak uit het oog, maar kan nu makkelijker de tab volgen en meegaan door de website.
 
 De focus is gemaakt in CSS met de anchor positioning focus. Wanneer een element focus heeft, krijgt hij een anchor name. Waardoor de anchor altijd naar het focused element gaat.
 
+```css
+/*Element met focus heet tijdelijk --focus-anchor*/
+button:focus-visible, a:focus-visible {
+    anchor-name: --focus-anchor;
+    --focus-color: var(--highlight-color);
+    outline: none;
+}
+ 
+/*Beweegt indicator naar volgend element met tab*/
+.focus-indicator {
+    position: fixed;
+    position-anchor: --focus-anchor;
+    z-index: 1000;
+ 
+    left: calc(anchor(left) - 0.5em);
+    top: calc(anchor(top) - 0.5em);
+    right:calc(anchor(right) - 0.5em);
+    bottom:calc(anchor(bottom) - 0.5em);
+ 
+    border: 3px solid var(--focus-color, var(--highlight-color));
+    border-radius: 10px;
+    pointer-events: none;
+ 
+    transition: .5s;
+}
+```
+
 ### ‘Lees voor’-knop
 
 We hebben voor deze knop inspiratie gehaald uit verschillende websites. Het leek ons ook een goede toevoeging omdat het voor veel slechtzienden vermoeiend is om te lezen. Dan zou je denken: 'Maar daar is toch een screenreader voor?', veel mensen die op een latere leeftijd slechtziend of blind zijn geworden zijn niet erg behendig met screenreaders of gebruiken hun restvisus om te navigeren over het web. Daar kan zo'n knop bij helpen.
+
+<img width="984" height="268" alt="Bezig met opnemen 2026-06-18 112516" src="https://github.com/user-attachments/assets/59a54898-c9b7-45b6-8cfc-7ee05d4acfd6" />
 
 Om deze knop te implementeren hebben we gebruik gemaakt van de 'Speech Synthesis' Interface, wat deel uitmaakt van de Web Speech API.
 
@@ -277,6 +264,8 @@ Initieel kwam Videlio met het idee om voor de website twee versies te maken, een
 Dit wilden we zo indelen, omdat het voor slechtzienden soms lang kan duren voordat zij weten of zij op de juiste plek op een website zijn. Tekst op een pagina kan erg lang zijn, het duurt gewoon even voordat een screenreader al die tekst heeft voorgelezen.
 
 Wij kwamen met een ander idee: Wat nou als je het visueel aantrekkelijke én de korte teksten op een website hebt? Hierdoor kwamen we bij het concept: 'progressive disclosure'. Dit betekent eigenlijk dat lange stukken tekst opgedeeld worden in kleinere stukken tekst. Mocht je meer willen lezen kun je op een knop drukken, wat meer informatie laat zien.
+
+<img width="1104" height="488" alt="Bezig met opnemen 2026-06-18 121634" src="https://github.com/user-attachments/assets/3aac1415-8f82-4a91-925f-4675a1688fbf" />
 
 Dit werkt als volgt: de paragrafen zitten in verschillende details elementen in elkaar genest. Hierdoor komt er steeds meer informatie beschikbaar zodra iemand op de toggle drukt.
 
