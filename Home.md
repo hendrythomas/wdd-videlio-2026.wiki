@@ -1,42 +1,80 @@
-# Design Rationale — Herdesign Videlio Website
+**Design rationale**
 
-*Minor Web Design & Development*
-*Eva Stam, Ocean Gonen, Romy Groen, Thomas Hendry*
+**Herdesign Videlio Website**
 
----
+**Minor Web Design & Development**
 
-## Inhoudsopgave
+**Eva Stam, Ocean Gonen, Romy Groen, Thomas Hendry**
 
-- [[Briefing Videlio](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#briefing-videlio)](#briefing-videlio)
-- [[Debriefing](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#debriefing)](#debriefing)
-- [[De probleemdefinitie](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#de-probleemdefinitie)](#de-probleemdefinitie)
-- [[Uitleg code](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#uitleg-code)](#uitleg-code)
-  - [[Eerste impressie](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#eerste-impressie)](#eerste-impressie)
-  - [[Ons trots](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#ons-trots)](#ons-trots)
-- [[Onze leerdoelen](https://claude.ai/chat/9dd29161-9ff6-4dc1-936d-899784c04141#onze-leerdoelen)](#onze-leerdoelen)
+# Inhoudsopgave
 
----
+[Briefing Videlio 2](#_Toc1622566068)
 
-## Briefing Videlio
+[Debriefing. 2](#_Toc602380699)
 
-**Contactgegevens:**
-- Roger Ravelli: roger@videlio.nl
-- Peter Meuleman: peter@videlio.nl
+[Opdracht: 3](#_Toc524389278)
 
-### Vragen tijdens briefing
+[Prioriteiten: 3](#_Toc1378414827)
 
-**Communicatie:**
+[Succescriteria: 3](#_Toc12215916)
+
+[Planning: 4](#_Toc1891711728)
+
+[Wijze van samenwerking: 4](#_Toc172555280)
+
+[Ontwerp: 4](#_Toc703392456)
+
+[De probleemdefinitie: 4](#_Toc2017381437)
+
+[Probleem: 5](#_Toc1201359329)
+
+[Doel van de website: 5](#_Toc1686780860)
+
+[Oplossing: 5](#_Toc533089794)
+
+[Uitleg code 6](#_Toc1988407499)
+
+[Eerste impressie 7](#_Toc1822408828)
+
+[Ons trots 7](#_Toc1375580418)
+
+[1\. Geanimeerde tab-index 8](#_Toc1258491046)
+
+[2\. ‘Lees voor’-knop 8](#_Toc854421767)
+
+[3\. Zoekbalk in dialoogvenster 9](#_Toc1260284087)
+
+[4\. Progressive disclosure 9](#_Toc988972318)
+
+[5\. Toegankelijkheidspaneel 10](#_Toc1738662942)
+
+[6\. Overige 10](#_Toc708212882)
+
+[Onze leerdoelen 11](#_Toc226465960)
+
+# Briefing Videlio
+
+Contactgegevens:
+
+Roger Ravelli: [roger@videlio.nl](mailto:roger@videlio.nl)  
+Peter Meuleman: [peter@videlio.nl](mailto:peter@videlio.nl)
+
+Vragen tijdens briefing.
+
+_Communicatie:_
+
 - Wat voor documentatie wordt er verwacht?
 - Zijn er voorkeuren voor de tussentijdse communicatie?
 - Hoe laat en waar spreken we iedere vrijdag af?
-- Wat voor structuur hebben de iteraties? (testen, nieuwe wensen, etc.)
+- Wat voor structuur hebben de iteraties? (testen, nieuwe wensen, etc)
 
-**Eisen:**
+_Eisen:_
+
 - Kun je de doelgroep/gebruiker zo concreet mogelijk omschrijven?
 - Wat zijn de specifieke doelen van de website?
-- Wat zijn de prioriteiten in functie?
-- Wat zijn de prioriteiten in ontwerp?
-- Wat is het Minimum Viable Product?
+- Wat zijn de prioriteiten in functie?  
+    Wat zijn de prioriteiten in ontwerp?
+- Wat is de Minimum Viable Product?
 - Wanneer is het product volgens jullie af?
 - Welke content moet op de voorgrond staan? Waar staat jullie focus op?
 - Wat wordt er wekelijks verwacht qua oplevering?
@@ -45,218 +83,306 @@
 - Hoeveel workshops verwachten jullie?
 - Wat bedoelen jullie precies met community? Wat willen jullie hiermee bereiken?
 
-**Ontwikkeling:**
+_Ontwikkeling:_
+
 - Zijn er al ideeën voor de nieuwe website?
 - Zijn er al bestaande projecten of voorbeelden?
 - Zijn er voorkeuren of afspraken voor programma's en code?
 - Hoe gaan we user tests doen? Worden we van testpersonen voorzien? Week 2 en/of 4.
 - Hoe wordt de content van de website nu geüpdatet? Moeten wij hier iets voor doen?
 
-**Toegankelijkheid:**
+_Toegankelijkheid:_
+
 - Hoe zien jullie het voor je als een website animaties heeft?
 - Tijdens de presentatie over de opdracht ging het over een parallelle website die speciaal is voor slechtzienden. Hoe zit dat precies?
 
----
+# Debriefing.
 
-## Debriefing
+## Opdracht:
 
-### Opdracht
+Onze taak is om een nieuwe website te maken voor Videlio.
 
-Onze taak is om een nieuwe website te maken voor Videlio. De website moet duidelijk maken waar Videlio voor staat: eigen regie, verbeeldingskracht, zelfredzaamheid, community, toegankelijkheid, kwetsbaarheid én stevigheid.
+De website moet duidelijk maken waar Videlio voor staat: eigen regie, verbeeldingskracht, zelfredzaamheid, community, toegankelijkheid, kwetsbaarheid én stevigheid.
 
 Een beetje rebels mag. We bewegen niet netjes binnen de lijntjes van de zorgindustrie. We organiseren geen zorg. We zorgen wél voor elkaar.
 
-De website moet niet vooral uitleggen. Hij moet uitnodigen, prikkelen en activeren. Bezoekers moeten snel hun route vinden:
+De website moet niet vooral uitleggen. Hij moet uitnodigen, prikkelen en activeren.
 
-- **Visually Impaired Persons (VIPs)** die zoeken naar herkenning, richting, inspiratie en/of activiteiten.
+Bezoekers moeten snel hun route vinden:
+
+- Visually Impaired Persons (VIPs) die zoeken naar herkenning, richting, inspiratie en/of activiteiten.
 - Mensen die niet alleen iets willen halen, maar ook willen bijdragen.
 - Ontwerpers, studenten en makers die willen bouwen aan slimme hulpmiddelen.
 - Ondernemers en partners die toegankelijkheid serieus willen nemen.
 - Organisaties die niet nóg een praatgroep zoeken, maar praktijkkracht.
 
-Om VIPs tegemoet te komen willen we een verkorte versie van de website maken waarbij zij sneller kunnen navigeren. Verder zou een koppeling met een CMS een goede toevoeging zijn, zodat Videlio zelf content kan aanpassen na de overdracht.
+Om VIPs tegemoet te komen willen we de een verkorte versie van de website maken waarbij zij sneller kunnen navigeren door de website heen.
 
-### Prioriteiten
+Verder zou het een goede toevoeging zijn om de website te kunnen koppelen met een Content Management Systeem (CMS). Zodat na de overdracht de content van de website nog aangepast kan worden door het bestuur van Videlio zelf.
 
-1. Een uitnodigende en activerende website maken voor potentiële leden van de Videlio gemeenschap.
-2. Zorgen dat de website toegankelijk is voor VIPs en dat zij zo snel mogelijk kunnen navigeren.
-3. Zorgen dat de website snel te navigeren is voor andere belanghebbenden.
-4. Toevoegen van een koppeling met een CMS.
+## Prioriteiten:
 
-### Succescriteria
+Het maken van een website die uitnodigend en activerend is voor potentiële leden van de gemeenschap van Videlio.
 
-- De website is snel te navigeren door mensen met een visuele beperking.
-- Het is duidelijk voor VIPs dat Videlio een gemeenschap is voor mensen met een visuele beperking.
-- Alle functionaliteiten op de website werken naar behoren.
-- Een blind of slechtziende persoon weet altijd waar op de website hij zich bevindt.
-- De opdrachtgever is tevreden met de website.
+Ervoor zorgen dat de website toegankelijk is voor VIPs en dat zij zo snel mogelijk kunnen navigeren door de website heen.
 
-### Planning
+Ervoor zorgen dat de website zo snel mogelijk te navigeren is voor andere belanghebbenden.
 
-- **Deadline:** 15 juni
-- **Taakverdeling:**
-  - Romy: workshop pagina
-  - Thomas: home pagina
-  - Ocean: over ons pagina
-  - Eva: projecten pagina
+Het toevoegen van een koppeling met een CMS.
 
-### Wijze van samenwerking
+## Succescriteria:
 
-We werken maandag t/m donderdag op school. Op vrijdag werken we 's ochtends thuis en gaan we 's middags rond 13:30 naar Utrecht bij Roger. Iedere schooldag houden we een stand-up en elke maandag een sprint-planning waarin we de feedback vanuit de vorige iteratie verwerken.
+- Als de website snel te navigeren is door mensen met een visuele beperking.
+- Als het duidelijk is voor VIPs dat Videlio een gemeenschap is voor mensen met een visuele beperking.
+- Als alle functionaliteiten op de website werken naar behoren.
+- Als blind of slechtziende persoon altijd weet waar op de website hij zich bevindt.
+- Als de opdrachtgever tevreden is met de website. We zullen prototypes blijven leveren en communiceren met de opdrachtgever.
 
-Communicatie met opdrachtgevers via **Signal**. Intern gebruik van **GitHub, Figma, Trello en Teams**.
+## Planning:
 
-### Ontwerp
+- 15 juni moet de website af zijn
+- _Taakverdeling:_
+- Iedereen maakt verschillende pagina's (we houden dit bij in Trello)
+- Romy: workshop pagina
+- Thomas: home pagina
+- Ocean: over ons pagina
+- Eva: projecten pagina
 
-De website is ontworpen voor de volgende gebruikers:
+## Wijze van samenwerking:
 
-**Slechtzienden (VIPs)** — 80% van de gebruikers
-- Videlio biedt een netwerk voor VIPs. Ze moeten gelijk een duidelijke indruk van de gemeenschap krijgen.
+We werken van ma tot do op school, dit staat nog open voor wijzigingen.
+
+Op vrijdag werken we 's ochtends thuis en gaan we 's middags rond 13:30 naar Utrecht bij Roger thuis.
+
+Iedere dag dat we op school werken houden we een stand-up.
+
+Verder maken we iedere maandag een sprint-planning waarin wij de feedback vanuit de vorige iteratie verwerken. We communiceren met de opdrachtgevers via Signal.
+
+Met het team maken we gebruik van Github, Figma, Trello en Teams.
+
+## Ontwerp:
+
+De website moet ontworpen zijn voor voor de volgende gebruikers:
+
+- Slechtzienden (VIPs)
+
+80% van de gebruikers bestaat uit VIPs. Dit is de belangrijkste doelgroep van de website
+
+- Videlio biedt een netwerk voor VIPs. VIPs moeten gelijk een duidelijke indruk van de gemeenschap krijgen.
 - VIPs moeten zich makkelijk kunnen inschrijven/contact op kunnen nemen.
+- Bedrijven:
+- Bedrijven moeten ook makkelijk contact op kunnen nemen.
+- Bedrijven moeten een professionele indruk krijgen van de website
 
-**Bedrijven**
-- Bedrijven moeten makkelijk contact op kunnen nemen.
-- Bedrijven moeten een professionele indruk krijgen van de website.
+# De probleemdefinitie:
 
----
+## Probleem:
 
-## De probleemdefinitie
+Videlio is een stichting die een gemeenschap wil maken voor Visually Impaired Persons (VIPs). Op dit moment is het bereik van Videlio kleiner dan zij willen. Met behulp van een nieuwe website willen ze dit bereik uitbreiden en hiermee een grotere gemeenschap ontwikkelen.
 
-### Probleem
+Een nieuwe website is nodig, omdat er een aantal dingen niet kloppen aan de huidige website. Het grootste probleem van de website is dat de website niet uitnodigend genoeg is voor nieuwe leden. Dit komt doordat het doel van de stichting op het eerste oogzicht niet erg duidelijk is, bezoekers weten niet precies wat Videlio inhoudt. Ook is het lastig om extra informatie te vinden, omdat deze verstopt zitten achter nieuwe pagina’s.
 
-Videlio is een stichting die een gemeenschap wil maken voor Visually Impaired Persons (VIPs). Op dit moment is het bereik van Videlio kleiner dan zij willen. Met een nieuwe website willen ze dit bereik uitbreiden en een grotere gemeenschap ontwikkelen.
+Verder zijn er nog een aantal kleine dingen die niet naar behoren werken op de website, denk hierbij aan bepaalde links die het niet doen.
 
-De huidige website schiet tekort doordat:
-- De website niet uitnodigend genoeg is voor nieuwe leden.
-- Het doel van de stichting op het eerste gezicht niet duidelijk is.
-- Extra informatie moeilijk te vinden is, verstopt achter nieuwe pagina's.
-- Bepaalde links niet werken.
-- Sommige VIPs behoefte hebben aan een samenvattende versie van de website.
+Nog een probleem aan de website is dat sommige VIPs behoefte hebben aan een samenvattende versie van de website. Dit kan zijn omdat zij meer informatie moeten filteren voordat zij bij de belangrijke content komen. Daarom moet er een oplossing komen waarbij VIPs een vergelijkbare ervaring kunnen hebben met die van mensen zonder visuele beperking.
 
-### Doel van de website
+## Doel van de website:
 
-Videlio wil dat hun website mensen activeert om mee te doen aan de gemeenschap. Bezoekers moeten snel hun route kunnen vinden. Omdat 80% van de doelgroep uit mensen met een visuele beperking bestaat, staat snelheid en toegankelijkheid voor deze groep centraal.
+Videlio wil dat hun website mensen activeert om mee te doen aan de gemeenschap. Ze willen dat de bezoekers snel hun route kunnen vinden over de website. Volgens Roger bestaat 80% van de doelgroep uit mensen met een visuele beperking. We willen er dus voor zorgen dat de website vooral snel is voor deze groep mensen. Hiernaast willen we ook andere belanghebbenden, zoals bijdragers, ontwerpers, ondernemers en partners ook fijn kunnen navigeren over de website.
 
-### Oplossing
+## Oplossing:
 
-Door de problemen op de huidige website te verbeteren hebben wij een volledig vernieuwde website voor Videlio ontworpen en gemaakt.
+Door de problemen op de huidige website te verbeteren hebben wij een volledige vernieuwde website voor Videlio ontworpen en gemaakt.
 
-**Duidelijke boodschap:** Direct op de eerste pagina brengen we met een korte, krachtige tekst over wat Videlio doet — een gemeenschap voor, door en met mensen met een visuele beperking.
+Het belangrijkste voor Videlio is om bezoekers direct een gevoel van welkom, herkenning en betrokkenheid te geven.
 
-**Verbeterde navigatiestructuur:** Belangrijke informatie is makkelijker te vinden en er zijn geen dode links.
+Een probleem in de huidige website is dat bezoekers niet meteen begrijpen wat Videlio doet en waarvoor de organisatie is.
 
-**Toegankelijkheid voor VIPs:** We hebben uitgebreid getest en oplossingen gebouwd rondom contrast, een toegankelijkheidsknop, een lees-voor-knop, geanimeerde tab-navigatie en volledige toetsenbordnavigatie.
+Wij lossen dit op door direct op de eerste pagina met een korte, maar krachtige tekst deze boodschap over te brengen.
 
-**Gevoel van erbij horen:** Via de slogan "samen anders zien" en teksten als "voor, door en met VIPs" wordt duidelijk dat iedereen welkom is om mee te doen én bij te dragen.
+Het laat zien waar Videlio voor staat: Een gemeenschap voor, door en met mensen met een visuele beperking.
 
-**CMS-koppeling:** De website is gekoppeld aan een CMS zodat het bestuur zelfstandig content kan aanpassen, toevoegen of verwijderen zonder technische kennis.
+Om te zorgen dat gebruikers snel hun weg kunnen vinden, maar er ook overzicht blijft hebben wij de navigatiestructuur aangepast.
 
----
+Belangrijke informatie is makkelijker te vinden en er zijn geen dode links.
 
-## Uitleg code
+Zoals eerder beschreven zijn 80% van de bezoekers VIPs.
 
-We begonnen in **VSCodium** met aparte HTML-, CSS- en JavaScript-bestanden, waarmee we snel prototypes konden maken en ideeën konden testen.
+Daarvoor zijn wij erg gaan kijken ne testen voor toegankelijkheid.
 
-Na twee weken stapten we over naar **Astro** in combinatie met **WordPress als headless CMS**. Dit maakte het ontwikkelen makkelijker door het gebruik van componenten en server-side data-ophaling. Omdat Daan (verantwoordelijke voor de website) bekend is met WordPress maar niet met programmeren, hopen we dat hij het CMS goed kan gebruiken.
+We hebben dit opgelost en meegenomen in ons contrast op de website, een toegankelijkheids-knop, een lees-voor-knop, tabben dat daadwerkelijk meebeweegt en toetsenbordnavigatie.
 
-Uiteindelijk kunnen zij via **tags** artikelen schrijven die in de juiste categorie terechtkomen. De opdrachtgever kan ook podcastafleveringen, links naar radio-uitzendingen en evenementen zoals workshops toevoegen en uitlichten.
+Videlio vindt het belangrijk dat deze VIPs zich niet alleen gehoord voelen, maar ook het gevoel krijgen dat ze er bij willen horen en willen meedoen.
 
-### Eerste impressie
+Dit nemen wij mee in het “samen anders zien” en het stukje tekst met “voor, door en met VIPs”. Maar ook het uitgelichte kopje op de eerste pagina.
 
-De homepage is het startpunt van de website én de 'Doe mee'-pagina. We wilden de indruk geven dat Videlio een gemeenschap is waar je werkelijk aan mee kunt doen — zo laagdrempelig mogelijk, zodat meer mensen gaan bijdragen.
+Het is meteen duidelijk dat er activiteiten zijn, waar iedereen aan mee mag doen.
 
-Op de homepage staat direct een uitgelichte workshop of bijeenkomst, zodat mensen zich meteen kunnen aanmelden. Terugkerende gebruikers zien gelijk wat er nieuw is en kunnen blijven participeren.
+Ook met ons kopje VIPlab wordt niet alleen duidelijk gemaakt wat VIPlab is en doet, maar dat iedereen welkom is om zowel langs te komen als te komen helpen.
 
-### Ons trots
+Om ervoor te zorgen dat de website na oplevering ook verder te ontwikkelen is en actueel blijft, hebben wij de website gekoppeld aan een CMS.
 
-Tijdens dit project zijn we achter verschillende dingen gekomen rondom toegankelijkheid op het web — door te testen met testpersonen en door nieuwe oplossingen te bedenken.
+Hierdoor kan het bestuur met hulp van Daan zelfstandig content aanpassen, toevoegen of verwijderen, zonder technische kennis.
 
-### 1. Geanimeerde tab-index
+Met deze oplossing hebben wij een toegankelijke, uitnodigende en gebruiksvriendelijke website gemaakt die aansluit bij de wensen van Videlio.
 
-Wanneer gebruikers met de Tab-toets door de website navigeren, beweegt de focus-indicator mee naar het volgende geselecteerde element. Vooral Peter (mede-opdrachtgever) verliest zijn muis vaak uit het oog, maar kan nu makkelijker de tab volgen.
+# Uitleg code
 
-De focus is gebouwd in CSS met **anchor positioning**. Wanneer een element focus krijgt, krijgt het een `anchor-name`, waardoor de indicator altijd naar het gefocuste element beweegt.
+Wij begonnen onze code te schrijven in VSCodium met apart html, css en javascript bestanden. Hierdoor konden we snel prototypes maken en verschillende ideeën testen.
 
-```css
-/* Element met focus heeft tijdelijk --focus-anchor */
-button:focus-visible, a:focus-visible {
-    anchor-name: --focus-anchor;
-    --focus-color: var(--highlight-color);
-    outline: none;
-}
+Na twee weken hebben wij de overstap naar Astro gemaakt in combinatie met Wordpress als headless CMS. Hierdoor werd het ontwikkelen gemakkelijker, omdat we gebruik konden maken van componenten. Ook werd de data uit het CMS server-side opgehaald. Daan, die verantwoordelijk is voor hun website, heeft geen ervaring met programmeren, maar is wel bekend met Wordpress. Daarom hopen we dat zij het CMS goed kunnen gebruiken. Het doel van het CMS is dan ook dat Videlio zelf evenementen, projecten, verhalen en andere content zelfstandig kan toevoegen of aanpassen.
 
-/* Beweegt indicator naar volgend element met tab */
-.focus-indicator {
-    position: fixed;
-    position-anchor: --focus-anchor;
-    z-index: 1000;
+Uiteindelijk zijn we zo ver gekomen dat zij aan de hand van 'tags' artikelen kunnen schrijven. De tags zorgen ervoor dat het artikel in de juiste categorie komt.
 
-    left: calc(anchor(left) - 0.5em);
-    top: calc(anchor(top) - 0.5em);
-    right: calc(anchor(right) - 0.5em);
-    bottom: calc(anchor(bottom) - 0.5em);
+Ook kan de opdrachtgever podcastafleveringen en links naar radio-uitzendingen uploaden. Verder is het ook mogelijk om evenementen zoals workshops of andere bijeenkomsten toe te voegen op de website en ook uit te lichten.
 
-    border: 3px solid var(--focus-color, var(--highlight-color));
-    border-radius: 10px;
-    pointer-events: none;
+## Eerste impressie
 
-    transition: .5s;
-}
-```
+De homepage is het startpunt van de website en is tegelijkertijd ook de 'Doe mee' pagina. Dit hebben we zo vormgegeven omdat wij de indruk willen geven dat Videlio een gemeenschap is waar je werkelijk aan mee kunt doen. Het moet zo laagdrempelig mogelijk zijn om te kunnen participeren, zodat er meer mensen gaan bijdragen.
 
-### 2. 'Lees voor'-knop
+  
+Op deze pagina staat dan ook gelijk een workshop of bijeenkomst uitgelicht, mensen kunnen zich gelijk aanmelden als ze dit willen. Terugkerende gebruikers zien gelijk wat er nieuw bij is en kunnen blijven participeren.
 
-Veel slechtzienden vinden lezen vermoeiend. Mensen die op latere leeftijd slechtziend of blind zijn geworden, zijn vaak niet handig met screenreaders of gebruiken hun restvisus om te navigeren. Een lees-voor-knop helpt bij dit probleem.
+## Ons trots
 
-De knop is geïmplementeerd via de **Speech Synthesis Interface**, onderdeel van de Web Speech API.
+Tijdens dit project zijn we achter verschillende dingen gekomen m.b.t. toegankelijkheid op het web. Dit hebben we gedaan door te testen met verschillende testpersonen en door nieuwe dingen te bedenken die wellicht zouden kunnen helpen.  
+Door hiermee te innoveren zijn we op verschillende oplossingen gekomen die hier uitgelegd zijn.
 
-### 3. Zoekbalk in dialoogvenster
+### Geanimeerde tab-index
 
-Tijdens een gebruikerstest in week drie met de externe testpersoon Ihab (ervaren screenreader-gebruiker) bleek dat hij een zoekbalk miste. We hebben deze geïmplementeerd zodat gebruikers snel naar de gewenste plek op de website kunnen navigeren.
+Wanneer gebruikers met de Tab-toets door de website navigeren, beweegt deze mee naar het volgende element dat is geselecteerd.
 
-Initieel stond de zoekbalk niet in een dialoogvenster, waardoor het onduidelijk was dat hij iets deed. Na aanpassing werkt het duidelijker. Voor de zoekfunctie over de hele website gebruikten we de library **Pagefind**. Een complicatie met dynamische podcast-pagina's werd opgelost door statische paden toe te voegen aan elk podcast-id.
+Tijdens het laatste gesprek met Roger en Peter waren zij hier erg tevreden mee. Vooral Peter verliest zijn muis vaak uit het oog, maar kan nu makkelijker de tab volgen en meegaan door de website.
 
-### 4. Progressive disclosure
+De focus is gemaakt in CSS met de anchor positioning focus. Wanneer een element focus heeft, krijgt hij een anchor name. Waardoor de anchor altijd naar het focused element gaat.
 
-Het oorspronkelijke idee was twee aparte websiteversies: één visueel aantrekkelijk voor zienden, één functioneel en kort voor slechtzienden. Lange teksten zijn problematisch voor screenreaders — het duurt gewoon even voordat alles is voorgelezen.
+### ‘Lees voor’-knop
 
-Onze oplossing: **progressive disclosure**. Lange teksten worden opgedeeld in kleinere stukken. Via een knop kan de gebruiker meer informatie ontsluiten. Technisch werkt dit via geneste `<details>`-elementen, waarbij steeds meer informatie beschikbaar komt zodra iemand op de toggle drukt.
+We hebben voor deze knop inspiratie gehaald uit verschillende websites. Het leek ons ook een goede toevoeging omdat het voor veel slechtzienden vermoeiend is om te lezen. Dan zou je denken: 'Maar daar is toch een screenreader voor?', veel mensen die op een latere leeftijd slechtziend of blind zijn geworden zijn niet erg behendig met screenreaders of gebruiken hun restvisus om te navigeren over het web. Daar kan zo'n knop bij helpen.
 
-### 5. Toegankelijkheidspaneel
+Om deze knop te implementeren hebben we gebruik gemaakt van de 'Speech Synthesis' Interface, wat deel uitmaakt van de Web Speech API.
 
-We voegden een toegankelijkheidspaneel toe waarmee gebruikers een contrastthema kunnen aanzetten of de tekstgrootte kunnen aanpassen. Dit werkt door CSS-waarden te injecteren met JavaScript.
+### Zoekbalk in dialoogvenster
 
-### 6. Overige keuzes
+In de derde week van de ontwikkeling van de website hebben wij een test gedaan met een extern testpersoon genaamd Ihab. Hij kan goed op weg met screenreaders, daarom vonden wij hem als testpersoon erg interessant. Hij vertelde ons dat hij een zoekbalk miste op onze website. Wij vonden zo'n zoekbalk een ontzettend goed idee en hebben deze geïmplementeerd zodat gebruikers snel kunnen komen waar ze willen komen op de website.
 
-- **Geen contactformulier:** Formulieren brengen onzekerheid bij gebruikers. In plaats daarvan hebben we **mailto-links** toegevoegd, zodat iedereen zijn eigen vertrouwde mailapp kan gebruiken.
-- **Geen Google Maps iframe:** Dit is niet toegankelijk via toetsenbordnavigatie. We plaatsten in plaats daarvan een link naar Google Maps én het adres in tekstvorm op de pagina.
+Eerst stond de zoekbalk nog niet in een dialoogvenster, waardoor het onduidelijk was voor gebruikers dat de zoekbalk werkelijk iets deed. Daarom hebben we de zoekbalk in een dialoogvenster gezet.
 
----
+Om de zoekfunctie over de hele website te gebruiken, hebben wij een library genaamd Pagefind gebruikt. Dit bracht soms nog complicaties met zich mee, omdat dit ook detailpagina's mee wilt nemen zoals bepaalde podcasts. Alleen deze waren nog niet vooraf bepaald. Door statische paden toe te voegen aan ieder podcast id was dit gelukkig verholpen.
 
-## Onze leerdoelen
+### Progressive disclosure
 
-De afgelopen 5 weken hebben wij een volledig vernieuwde website voor Videlio ontworpen en gebouwd — een stichting voor en door mensen met een visuele beperking. De bestaande website miste overzicht, had veel dode links en communiceerde onvoldoende wat Videlio wil bereiken.
+Initieel kwam Videlio met het idee om voor de website twee versies te maken, een low vision versie en een full vision versie. Het idee hierbij was dat er voor zienden een visueel aantrekkelijke website was, waarbij de informatie op de juiste plekken was ingedeeld. De versie voor slechtzienden of blinden was juist erg functioneel en kort.
 
-### Romy
+Dit wilden we zo indelen, omdat het voor slechtzienden soms lang kan duren voordat zij weten of zij op de juiste plek op een website zijn. Tekst op een pagina kan erg lang zijn, het duurt gewoon even voordat een screenreader al die tekst heeft voorgelezen.
 
-1. Beter worden in het overdragen van kennis en het pitchen van ideeën.
-2. Beter worden in het ontwerpen van een website — thema aanhouden en goede flow creëren.
-3. Beter worden in samenwerken, met name in het leiden van een groep.
+Wij kwamen met een ander idee: Wat nou als je het visueel aantrekkelijke én de korte teksten op een website hebt? Hierdoor kwamen we bij het concept: 'progressive disclosure'. Dit betekent eigenlijk dat lange stukken tekst opgedeeld worden in kleinere stukken tekst. Mocht je meer willen lezen kun je op een knop drukken, wat meer informatie laat zien.
 
-### Eva
+Dit werkt als volgt: de paragrafen zitten in verschillende details elementen in elkaar genest. Hierdoor komt er steeds meer informatie beschikbaar zodra iemand op de toggle drukt.
 
-1. Meer durven vragen aan medestudenten — direct stellen, niet afvragen of het een domme vraag is.
-2. Oefenen met eenvoudige JavaScript binnen het project.
-3. Experimenteren met nieuwe CSS-mogelijkheden in plaats van altijd JavaScript te gebruiken.
+### Toegankelijkheidspaneel
 
-### Ocean
+Verder hebben wij ook een toegankelijkheidspaneel toegevoegd. Hiermee kunnen gebruikers een contrastthema aanzetten of de tekst groter en kleiner maken. Dit doen we door de waardes te injecteren met JavaScript.
 
-1. Technische keuzes beter kunnen presenteren aan niet-technici, zonder jargon.
-2. Eerder feedback ophalen en itereren — minimaal twee tussentijdse feedbackmomenten inplannen.
-3. Web performance beter begrijpen en optimaliseren.
+### Overige
 
-### Thomas
+Verder hebben we er bewust voor gekozen om geen contactformulier op de website te zetten, omdat een contactformulier snel onzekerheid brengt bij mensen. In de plaats hiervoor hebben wij mail links toegevoegd in de website, waardoor iedereen zijn eigen bekende mail applicatie kan gebruiken om contact op te nemen met Videlio.
 
-1. CSS-animaties gepast leren toepassen op content.
-2. Een unieke layout kunnen maken die aansluit bij de identiteit van de organisatie.
-3. Een website maken die getest is op mobiel via een echte gebruikerstest.
+Ook hebben wij op de contactpagina geen Google Maps Iframe gebruikt omdat deze niet toegankelijk is via tabben. Daarom hebben wij een link naar Google Maps op de website gezet om de locatie te delen. Ook staat het adres zelf op de website.
+
+# Onze leerdoelen
+
+De afgelopen 5 weken zijn wij bezig geweest met het ontwerpen en maken van een nieuwe webite voor Videlio.
+
+Videlio is een stichting voor en door mensen met een visuele beperking (VIPs)  
+<br/>Videlio heeft al een website, maar hier is geen duidelijk overzicht, veel dode links en niet duidelijk wat zij precies willen bereiken.
+
+Dit willen zij veranderen met de nieuwe website tijdens de meesterproef.
+
+Met de website wil Videlio dat de gebruiker (die hoogstwaarschijnlijk blind of slechtziend) zich direct welkom voelt.
+
+Het idee krijgen dit ben ik en hier wil ik bij horen.
+
+Iedereen is welkom en iedereen mag zijn steentje bijdragen.
+
+**WAT ONZE LEERDOELEN WAREN**  
+Romy
+
+1.  Ik wil beter worden in het overdragen van mijn kennis en hierbij beter worden in het pitchen van mijn ideeën.
+2.  Ik wil beter worden in het ontwerpen van een website, hierbij doel ik op het aanhouden van een thema en zorgen voor een goede flow van de website.
+3.  Ik wil beter worden in samenwerken en daarin met name het leiden van een groep. Dit wil ik later ook kunnen toepassen tijdens mijn werk als dit nodig is.
+
+Eva
+
+1.  Meer durven vragen bij medestudenten.
+
+Dit wil ik doen door vragen die ik heb direct te stellen.
+
+Niet wachten en afvragen of het misschien een domme vraag is.
+
+Als ik het niet vraag kom ik het nooit te weten.
+
+1.  Binnen het project oefenen met (eenvoudige) JavaScript.
+
+Dit kan ik doen voor online oefeningen met JavaScript te proberen.
+
+Ook als iets tijdens de meesterproef met JavaScript gedaan moet worden kan ik de uitdaging aangaan door dit op mij te
+
+nemen, inplaats dit bij iemand anders neer te leggen.
+
+1.  Wat meer experimenteren met CSS.
+
+HTML en CSS zijn nog steeds in ontwikkeling, zodat er
+
+minder JavaScript gebruikt hoeft te worden.
+
+Nieuwe code dat uitkomt lees ik wel eens, maar pas ik nooit toe.
+
+Ik wil iets van de nieuw uitgekomen code toepassen.
+
+Ocean
+
+1.  Mijn werk beter kunnen presenteren aan niet-technici
+
+Ik merk dat ik technische keuzes moeilijk kan uitleggen aan mensen
+
+buiten de ICT. Voor de meesterproef wil ik bewust oefenen met het
+
+vertalen van wat ik bouw naar waarom het relevant is — zonder
+
+jargon
+
+1.  Eerder feedback op eigen werk ophalen en itereren.
+2.  Web performance beter begrijpen en optimaliseren.
+
+Tijdens de minor merkte ik dat ik te lang solo doorwerkte voor ik iets liet
+
+zien. Voor de meesterproef wil ik minimaal twee tussentijdse
+
+feedbackmomenten inplannen — met medestudenten of de
+
+opdrachtgever.
+
+Thomas
+
+1.  Ik wil leren hoe ik CSS-animaties gepast toepas op content.
+
+Ik ga dit doen door meer onderzoek te doen.
+
+Dit doel is bereikt als ik 1 animatie heb getest en op de website
+
+Gezet.
+
+1.  Ik wil een unieke layout kunnen maken.
+
+Ik ga dit doen door de identiteit van de organisatie te begrijpen en
+
+verwerken in de layout.
+
+Dit doel is bereikt als de layout van de website geïmplementeerd is.
+
+1.  Ik wil een website maken die voor mobiel getest is.
+
+Ik ga dit doen door een echte user test uit te voeren.
+
+Dit doel is bereikt als ik voldoe aan de bijbehorende eisen.
